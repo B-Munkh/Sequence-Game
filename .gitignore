@@ -1,0 +1,10 @@
+# Dependency Directories
+/client/node_modules
+/server/node_modules
+
+# Environment Variables & Secrets
+.env
+/server/.env 
+
+# Build Artifacts
+/client/dist

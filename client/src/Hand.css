@@ -1,0 +1,52 @@
+/* Style for the container that wraps all the individual card slots */
+.card-container {
+    display: flex;         
+    flex-direction: row;   
+    box-sizing: border-box; 
+    gap: 10px;             
+    padding: 10px;         
+    margin: 0;
+    
+    background-color: #333; 
+    width: 100%;
+    overflow-x: auto;      
+}
+
+/* Style for each individual card slot (e.g., the 2H box) */
+.card-slot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 60px;       
+    height: 90px;
+    background-color: #f0f0f0; 
+    color: black;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    flex-shrink: 0; 
+}
+
+/* Style applied to the card-slot when the user has clicked on it */
+.card-slot.selected {
+    border-color: yellow; 
+    border-width: 4px;    
+    box-shadow: 0 0 10px rgba(255, 255, 0, 0.5); 
+    padding: 0;           /* Ensures consistent sizing when border increases */
+}
+
+/* Style for the main hand wrapper (.player-hand) */
+.player-hand {
+    margin: 20px 0;
+    padding: 15px;         
+    border: 1px solid #555;
+    box-sizing: border-box; 
+}
+
+/* Style applied to the player-hand wrapper when it is the player's turn */
+.active-turn {
+    border-color: limegreen;
+    box-shadow: 0 0 5px limegreen;
+}
